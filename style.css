@@ -1,0 +1,51 @@
+
+body {
+    font-family: Arial;
+    background: #e8f1eb;
+    text-align: center;
+    padding: 30px;
+}
+
+.con{
+    background: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+h1 {
+    color: #176044;
+}
+
+select, button {
+    padding: 12px;
+    margin: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+select {
+    background: #eee;
+}
+
+button {
+    background: #176044;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #23845d;
+}
+
+.food-box {
+    background: #e8f1eb;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 12px;
+}
+
+#foodName {
+    color: #176044;
+}
